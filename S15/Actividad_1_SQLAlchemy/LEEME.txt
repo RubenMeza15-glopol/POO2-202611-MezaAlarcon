@@ -1,0 +1,25 @@
+ACTIVIDAD 1A - SQLALCHEMY (CRUD + QUERIES)
+
+OBJETIVO
+Implementar el modelo ORM y el repositorio SQLAlchemy; registrar cinco estudiantes,
+consultar aprobados desde PPA 10.5, obtener el ranking Top 3 y ejecutar pruebas.
+
+ARCHIVOS PRINCIPALES
+- estudiante.py: entidad Estudiante (datos del dominio).
+- modelos.py: tabla estudiante para SQLAlchemy (sin email en esta actividad).
+- repositorio_sqlalchemy.py: guardar, buscar, listar, eliminar, aprobados y ranking.
+- repositorio_memoria.py y servicio_estudiante.py: permiten probar la sustitución del repositorio.
+- test_semana15.py: pruebas automatizadas para memoria y SQLite.
+- main.py: demostración de los cinco estudiantes y consultas solicitadas.
+
+EJECUTAR EN VS CODE / POWERSHELL
+1. Abrir esta carpeta en VS Code.
+2. python -m pip install -r requirements.txt
+3. python main.py
+4. python -m pytest -v
+
+NOTA
+La base academico.db se crea automáticamente en esta carpeta al ejecutar main.py.
+Para comenzar con una base vacía, cierra el programa y elimina academico.db antes de repetir.
+La búsqueda de un estudiante es una demostración adicional; el énfasis de la guía está
+en la sustitución, cinco registros, filtrar_aprobados(10.5) y ranking_top_n(3).

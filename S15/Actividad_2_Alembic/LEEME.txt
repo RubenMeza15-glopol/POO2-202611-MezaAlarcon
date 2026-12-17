@@ -1,0 +1,28 @@
+ACTIVIDAD 2A - ALEMBIC (MIGRACIONES SIN PERDIDA DE DATOS)
+
+OBJETIVO
+Partir de una tabla estudiante que todavía no tiene email, agregar el campo email
+con la primera migración y crear el índice ix_estudiante_nombre con la segunda.
+Comprobar que los cinco registros originales permanecen iguales.
+
+ARCHIVOS PRINCIPALES
+- bootstrap_inicial.py: crea la BD inicial SIN email e inserta cinco estudiantes.
+- modelos.py: modelo SQLAlchemy final, que ya declara email.
+- alembic.ini y migrations/env.py: configuración de Alembic y metadata.
+- migrations/versions/: las dos migraciones encadenadas.
+- main.py: ejecuta la preparación, alembic upgrade head y la verificación.
+
+EJECUTAR EN VS CODE / POWERSHELL
+1. Abrir esta carpeta en VS Code.
+2. python -m pip install -r requirements.txt
+3. python main.py
+
+IMPORTANTE
+El script main.py elimina y vuelve a crear academico.db DENTRO DE ESTA CARPETA
+para repetir una demostración limpia. No apunta a la base de datos de Actividad 1
+ni a la base original de tu carpeta S15. No guardes datos propios en esta BD de práctica.
+
+RESULTADO ESPERADO
+- Antes: tabla estudiante sin columna email y cinco registros.
+- Después: columna email presente, índice ix_estudiante_nombre presente, cinco
+  registros conservados y revisión Alembic registrada.

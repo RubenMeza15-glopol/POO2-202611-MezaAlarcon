@@ -1,0 +1,32 @@
+SIS206 - SEMANA 15 | PROYECTO LISTO PARA COMPILAR A EXE
+
+CONTENIDO
+- interfaz_s15.py: interfaz gráfica principal (Tkinter).
+- módulos .py: dominio, repositorios, servicio y creación de BD.
+- alembic.ini y migrations/: configuración e historial de migraciones.
+- test_semana15.py: pruebas automatizadas.
+- requirements.txt: dependencias.
+- COMPILAR_EXE.bat: prepara entorno e intenta generar el ejecutable.
+- EJECUTAR_DESDE_CODIGO.bat: ejecuta el proyecto sin compilar.
+
+REQUISITOS PARA COMPILAR
+- Windows 10/11 de 64 bits.
+- Python 3.11 o 3.12 instalado desde python.org.
+- Durante la instalación de Python, marcar “Add Python to PATH”.
+- Conexión a Internet la primera vez para instalar las dependencias.
+
+PASOS
+1. Extrae esta carpeta en una ubicación normal, por ejemplo el Escritorio.
+2. Abre la carpeta Compilar_SIS206_Semana15.
+3. Haz doble clic en COMPILAR_EXE.bat.
+4. Espera a que termine. El ejecutable aparecerá en:
+   dist\SIS206_Semana15\SIS206_Semana15.exe
+5. Para trasladar el programa a otra PC, copia TODA la carpeta
+   dist\SIS206_Semana15, no solamente el archivo EXE.
+
+NOTAS
+- El EXE se debe compilar en Windows; PyInstaller no genera un EXE de Windows
+  desde Linux.
+- La base academico.db se crea/usa junto al EXE al ejecutarlo.
+- La carpeta migrations y alembic.ini se incluyen como recursos internos.
+- El botón de pruebas usa pytest incluido en el paquete.
